@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.ColorOSInCall" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">#06080B</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowBackground">@drawable/incall_background</item>
+        <item name="colorAccent">@color/incall_answer</item>
+    </style>
+</resources>
