@@ -1,0 +1,20 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <queries><package android:name="com.coloros.dialer.port" /></queries>
+    <application
+        android:allowBackup="false"
+        android:label="ColorOS 17 InCallUI"
+        android:theme="@style/Theme.ColorOSInCall"
+        android:supportsRtl="true">
+        <activity
+            android:name=".InCallActivity"
+            android:exported="true"
+            android:showWhenLocked="true"
+            android:turnScreenOn="true"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="com.coloros.incallui.port.SHOW_CALL" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
