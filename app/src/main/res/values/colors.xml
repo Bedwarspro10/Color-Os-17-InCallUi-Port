@@ -1,0 +1,10 @@
+<resources>
+    <color name="incall_bg_top">#212C3C</color>
+    <color name="incall_bg_bottom">#06080B</color>
+    <color name="incall_red">#EB3B2F</color>
+    <color name="incall_answer">#00BD13</color>
+    <color name="incall_reject">#ED4040</color>
+    <color name="incall_text">#FFFFFF</color>
+    <color name="incall_muted_text">#B9C1CC</color>
+    <color name="incall_glass">#26FFFFFF</color>
+</resources>
