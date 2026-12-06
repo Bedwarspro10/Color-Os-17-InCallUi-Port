@@ -1,0 +1,1418 @@
+{
+  "AL": {
+    "countryCode": "AL",
+    "numberRegion": 355,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "DZ": {
+    "countryCode": "阿尔及利亚",
+    "numberRegion": 213,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "AF": {
+    "countryCode": "阿富汗",
+    "numberRegion": 93,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "AR": {
+    "countryCode": "阿根廷",
+    "numberRegion": 54,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "es"
+  },
+  "AE": {
+    "countryCode": "阿拉伯联合酋长国",
+    "numberRegion": 971,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "AW": {
+    "countryCode": "阿鲁巴",
+    "numberRegion": 297,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "OM": {
+    "countryCode": "阿曼",
+    "numberRegion": 968,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "AZ": {
+    "countryCode": "阿塞拜疆",
+    "numberRegion": 994,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "EG": {
+    "countryCode": "埃及",
+    "numberRegion": 20,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "ET": {
+    "countryCode": "埃塞俄比亚",
+    "numberRegion": 251,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "IE": {
+    "countryCode": "爱尔兰",
+    "numberRegion": 353,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "EE": {
+    "countryCode": "爱沙尼亚",
+    "numberRegion": 372,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "AD": {
+    "countryCode": "安道尔",
+    "numberRegion": 376,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "es"
+  },
+  "AO": {
+    "countryCode": "安哥拉",
+    "numberRegion": 244,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "AI": {
+    "countryCode": "安圭拉",
+    "numberRegion": 1264,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "AG": {
+    "countryCode": "安提瓜和巴布达",
+    "numberRegion": 1268,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "AT": {
+    "countryCode": "奥地利",
+    "numberRegion": 43,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "AX": {
+    "countryCode": "奥兰群岛",
+    "numberRegion": 35818,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "AU": {
+    "countryCode": "澳大利亚",
+    "numberRegion": 61,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "MO": {
+    "countryCode": "澳门（中国）",
+    "numberRegion": 853,
+    "CNDefaultLanguage": "zh",
+    "EXPDefaultLanguage": "zh"
+  },
+  "BB": {
+    "countryCode": "巴巴多斯",
+    "numberRegion": 1246,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "PG": {
+    "countryCode": "巴布亚新几内亚",
+    "numberRegion": 675,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "BS": {
+    "countryCode": "巴哈马",
+    "numberRegion": 1242,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "PK": {
+    "countryCode": "巴基斯坦",
+    "numberRegion": 92,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "PY": {
+    "countryCode": "巴拉圭",
+    "numberRegion": 595,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "es"
+  },
+  "PS": {
+    "countryCode": "巴勒斯坦领土",
+    "numberRegion": 970,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "BH": {
+    "countryCode": "巴林",
+    "numberRegion": 973,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "PA": {
+    "countryCode": "巴拿马",
+    "numberRegion": 507,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "es"
+  },
+  "BR": {
+    "countryCode": "巴西",
+    "numberRegion": 55,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "BY": {
+    "countryCode": "白俄罗斯",
+    "numberRegion": 375,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "BM": {
+    "countryCode": "百慕大",
+    "numberRegion": 1441,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "BG": {
+    "countryCode": "保加利亚",
+    "numberRegion": 359,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "MP": {
+    "countryCode": "北马里亚纳群岛",
+    "numberRegion": 1670,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "MK": {
+    "countryCode": "北马其顿",
+    "numberRegion": 389,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "BJ": {
+    "countryCode": "贝宁",
+    "numberRegion": 229,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "BE": {
+    "countryCode": "比利时",
+    "numberRegion": 32,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "IS": {
+    "countryCode": "冰岛",
+    "numberRegion": 354,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "PR": {
+    "countryCode": "波多黎各",
+    "numberRegion": "1787/1939",
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "es"
+  },
+  "PL": {
+    "countryCode": "波兰",
+    "numberRegion": 48,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "BA": {
+    "countryCode": "波斯尼亚和黑塞哥维纳",
+    "numberRegion": 387,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "BO": {
+    "countryCode": "玻利维亚",
+    "numberRegion": 591,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "es"
+  },
+  "BZ": {
+    "countryCode": "伯利兹",
+    "numberRegion": 501,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "BW": {
+    "countryCode": "博茨瓦纳",
+    "numberRegion": 267,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "BT": {
+    "countryCode": "不丹",
+    "numberRegion": 975,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "BF": {
+    "countryCode": "布基纳法索",
+    "numberRegion": 226,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "BI": {
+    "countryCode": "布隆迪",
+    "numberRegion": 257,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "KP": {
+    "countryCode": "朝鲜",
+    "numberRegion": 850,
+    "CNDefaultLanguage": "ko",
+    "EXPDefaultLanguage": "en"
+  },
+  "GQ": {
+    "countryCode": "赤道几内亚",
+    "numberRegion": 240,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "es"
+  },
+  "DK": {
+    "countryCode": "丹麦",
+    "numberRegion": 45,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "DE": {
+    "countryCode": "德国",
+    "numberRegion": 49,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "TL": {
+    "countryCode": "东帝汶",
+    "numberRegion": 670,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "TG": {
+    "countryCode": "多哥",
+    "numberRegion": 228,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "DO": {
+    "countryCode": "多米尼加共和国",
+    "numberRegion": "1809/1829/1849",
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "es"
+  },
+  "DM": {
+    "countryCode": "多米尼克",
+    "numberRegion": 1767,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "RU": {
+    "countryCode": "俄罗斯",
+    "numberRegion": 7,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "EC": {
+    "countryCode": "厄瓜多尔",
+    "numberRegion": 593,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "es"
+  },
+  "ER": {
+    "countryCode": "厄立特里亚",
+    "numberRegion": 291,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "FR": {
+    "countryCode": "法国",
+    "numberRegion": 33,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "FO": {
+    "countryCode": "法罗群岛",
+    "numberRegion": 298,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "PF": {
+    "countryCode": "法属波利尼西亚",
+    "numberRegion": 689,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "GF": {
+    "countryCode": "法属圭亚那",
+    "numberRegion": 594,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "MF": {
+    "countryCode": "法属圣马丁",
+    "numberRegion": 590,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "PH": {
+    "countryCode": "菲律宾",
+    "numberRegion": 63,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "FJ": {
+    "countryCode": "斐济",
+    "numberRegion": 679,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "FI": {
+    "countryCode": "芬兰",
+    "numberRegion": 358,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "CV": {
+    "countryCode": "佛得角",
+    "numberRegion": 238,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "GM": {
+    "countryCode": "冈比亚",
+    "numberRegion": 220,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "CG": {
+    "countryCode": "刚果（布）",
+    "numberRegion": 242,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "CD": {
+    "countryCode": "刚果（金）",
+    "numberRegion": 243,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "CO": {
+    "countryCode": "哥伦比亚",
+    "numberRegion": 57,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "es"
+  },
+  "CR": {
+    "countryCode": "哥斯达黎加",
+    "numberRegion": 506,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "es"
+  },
+  "GD": {
+    "countryCode": "格林纳达",
+    "numberRegion": 1473,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "GE": {
+    "countryCode": "格鲁吉亚",
+    "numberRegion": 995,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "GG": {
+    "countryCode": "根西岛",
+    "numberRegion": 441481,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "CU": {
+    "countryCode": "古巴",
+    "numberRegion": 53,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "es"
+  },
+  "GP": {
+    "countryCode": "瓜德罗普",
+    "numberRegion": 590,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "GU": {
+    "countryCode": "关岛",
+    "numberRegion": 1671,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "GY": {
+    "countryCode": "圭亚那",
+    "numberRegion": 592,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "KZ": {
+    "countryCode": "哈萨克斯坦",
+    "numberRegion": 7,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "HT": {
+    "countryCode": "海地",
+    "numberRegion": 509,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "KR": {
+    "countryCode": "韩国",
+    "numberRegion": 82,
+    "CNDefaultLanguage": "ko",
+    "EXPDefaultLanguage": "en"
+  },
+  "NL": {
+    "countryCode": "荷兰",
+    "numberRegion": 31,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "BQ": {
+    "countryCode": "荷属加勒比区",
+    "numberRegion": 599,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "SX": {
+    "countryCode": "荷属圣马丁",
+    "numberRegion": 1721,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "ME": {
+    "countryCode": "黑山",
+    "numberRegion": 382,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "HN": {
+    "countryCode": "洪都拉斯",
+    "numberRegion": 504,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "es"
+  },
+  "KI": {
+    "countryCode": "基里巴斯",
+    "numberRegion": 686,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "DJ": {
+    "countryCode": "吉布提",
+    "numberRegion": 253,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "KG": {
+    "countryCode": "吉尔吉斯斯坦",
+    "numberRegion": 996,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "GN": {
+    "countryCode": "几内亚",
+    "numberRegion": 224,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "GW": {
+    "countryCode": "几内亚比绍",
+    "numberRegion": 245,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "CA": {
+    "countryCode": "加拿大",
+    "numberRegion": 1,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "GH": {
+    "countryCode": "加纳",
+    "numberRegion": 233,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "IC": {
+    "countryCode": "加纳利群岛",
+    "numberRegion": 34,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "es"
+  },
+  "GA": {
+    "countryCode": "加蓬",
+    "numberRegion": 241,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "KH": {
+    "countryCode": "柬埔寨",
+    "numberRegion": 855,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "CZ": {
+    "countryCode": "捷克",
+    "numberRegion": 420,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "ZW": {
+    "countryCode": "津巴布韦",
+    "numberRegion": 263,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "CM": {
+    "countryCode": "喀麦隆",
+    "numberRegion": 237,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "QA": {
+    "countryCode": "卡塔尔",
+    "numberRegion": 974,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "KY": {
+    "countryCode": "开曼群岛",
+    "numberRegion": 1345,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "CC": {
+    "countryCode": "科科斯（基林）群岛",
+    "numberRegion": 61891,
+    "CNDefaultLanguage": "ms",
+    "EXPDefaultLanguage": "ms"
+  },
+  "KM": {
+    "countryCode": "科摩罗",
+    "numberRegion": 269,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "CI": {
+    "countryCode": "科特迪瓦",
+    "numberRegion": 225,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "KW": {
+    "countryCode": "科威特",
+    "numberRegion": 965,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "HR": {
+    "countryCode": "克罗地亚",
+    "numberRegion": 385,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "KE": {
+    "countryCode": "肯尼亚",
+    "numberRegion": 254,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "CK": {
+    "countryCode": "库克群岛",
+    "numberRegion": 682,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "AN": {
+    "countryCode": "库拉索",
+    "numberRegion": 5999,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "LV": {
+    "countryCode": "拉脱维亚",
+    "numberRegion": 371,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "LS": {
+    "countryCode": "莱索托",
+    "numberRegion": 266,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "LA": {
+    "countryCode": "老挝",
+    "numberRegion": 856,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "LB": {
+    "countryCode": "黎巴嫩",
+    "numberRegion": 961,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "LT": {
+    "countryCode": "立陶宛",
+    "numberRegion": 370,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "LR": {
+    "countryCode": "利比里亚",
+    "numberRegion": 231,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "LY": {
+    "countryCode": "利比亚",
+    "numberRegion": 218,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "LI": {
+    "countryCode": "列支敦士登",
+    "numberRegion": 423,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "RE": {
+    "countryCode": "留尼汪",
+    "numberRegion": 262,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "LU": {
+    "countryCode": "卢森堡",
+    "numberRegion": 352,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "RW": {
+    "countryCode": "卢旺达",
+    "numberRegion": 250,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "RO": {
+    "countryCode": "罗马尼亚",
+    "numberRegion": 40,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "MG": {
+    "countryCode": "马达加斯加",
+    "numberRegion": 261,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "IM": {
+    "countryCode": "马恩岛",
+    "numberRegion": 441624,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "MV": {
+    "countryCode": "马尔代夫",
+    "numberRegion": 960,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "MT": {
+    "countryCode": "马耳他",
+    "numberRegion": 356,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "MW": {
+    "countryCode": "马拉维",
+    "numberRegion": 265,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "MY": {
+    "countryCode": "马来西亚",
+    "numberRegion": 60,
+    "CNDefaultLanguage": "ms",
+    "EXPDefaultLanguage": "ms"
+  },
+  "ML": {
+    "countryCode": "马里",
+    "numberRegion": 223,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "MH": {
+    "countryCode": "马绍尔群岛",
+    "numberRegion": 692,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "MQ": {
+    "countryCode": "马提尼克",
+    "numberRegion": 596,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "MU": {
+    "countryCode": "毛里求斯",
+    "numberRegion": 230,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "MR": {
+    "countryCode": "毛里塔尼亚",
+    "numberRegion": 222,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "US": {
+    "countryCode": "美国",
+    "numberRegion": 1,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "AS": {
+    "countryCode": "美属萨摩亚",
+    "numberRegion": 1684,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "VI": {
+    "countryCode": "美属维尔京群岛",
+    "numberRegion": 1340,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "MN": {
+    "countryCode": "蒙古",
+    "numberRegion": 976,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "MS": {
+    "countryCode": "蒙特塞拉特",
+    "numberRegion": 1664,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "BD": {
+    "countryCode": "孟加拉国",
+    "numberRegion": 880,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "PE": {
+    "countryCode": "秘鲁",
+    "numberRegion": 51,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "es"
+  },
+  "FM": {
+    "countryCode": "密克罗尼西亚",
+    "numberRegion": 691,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "MM": {
+    "countryCode": "缅甸",
+    "numberRegion": 95,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "MD": {
+    "countryCode": "摩尔多瓦",
+    "numberRegion": 373,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "MA": {
+    "countryCode": "摩洛哥",
+    "numberRegion": 212,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "MC": {
+    "countryCode": "摩纳哥",
+    "numberRegion": 377,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "MZ": {
+    "countryCode": "莫桑比克",
+    "numberRegion": 258,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "MX": {
+    "countryCode": "墨西哥",
+    "numberRegion": 52,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "es"
+  },
+  "NA": {
+    "countryCode": "纳米比亚",
+    "numberRegion": 264,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "ZA": {
+    "countryCode": "南非",
+    "numberRegion": 27,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "SS": {
+    "countryCode": "南苏丹",
+    "numberRegion": 211,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "NR": {
+    "countryCode": "瑙鲁",
+    "numberRegion": 674,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "NP": {
+    "countryCode": "尼泊尔",
+    "numberRegion": 977,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "NI": {
+    "countryCode": "尼加拉瓜",
+    "numberRegion": 505,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "es"
+  },
+  "NG": {
+    "countryCode": "尼日利亚",
+    "numberRegion": 234,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "NU": {
+    "countryCode": "纽埃",
+    "numberRegion": 683,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "NO": {
+    "countryCode": "挪威",
+    "numberRegion": 47,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "NF": {
+    "countryCode": "诺福克岛",
+    "numberRegion": 6723,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "PW": {
+    "countryCode": "帕劳",
+    "numberRegion": 680,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "PN": {
+    "countryCode": "皮特凯恩群岛",
+    "numberRegion": 649,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "PT": {
+    "countryCode": "葡萄牙",
+    "numberRegion": 351,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "JP": {
+    "countryCode": "日本",
+    "numberRegion": 81,
+    "CNDefaultLanguage": "ja",
+    "EXPDefaultLanguage": "ja"
+  },
+  "SE": {
+    "countryCode": "瑞典",
+    "numberRegion": 46,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "CH": {
+    "countryCode": "瑞士",
+    "numberRegion": 41,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "SV": {
+    "countryCode": "萨尔瓦多",
+    "numberRegion": 503,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "es"
+  },
+  "WS": {
+    "countryCode": "萨摩亚",
+    "numberRegion": 685,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "RS": {
+    "countryCode": "塞尔维亚",
+    "numberRegion": 381,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "SL": {
+    "countryCode": "塞拉利昂",
+    "numberRegion": 232,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "SN": {
+    "countryCode": "塞内加尔",
+    "numberRegion": 221,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "CY": {
+    "countryCode": "塞浦路斯",
+    "numberRegion": 357,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "SC": {
+    "countryCode": "塞舌尔",
+    "numberRegion": 248,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "SA": {
+    "countryCode": "沙特阿拉伯",
+    "numberRegion": 966,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "BL": {
+    "countryCode": "圣巴泰勒米",
+    "numberRegion": 590,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "CX": {
+    "countryCode": "圣诞岛",
+    "numberRegion": 672,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "ST": {
+    "countryCode": "圣多美和普林西比",
+    "numberRegion": 239,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "SH": {
+    "countryCode": "圣赫勒拿",
+    "numberRegion": 290,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "KN": {
+    "countryCode": "圣基茨和尼维斯",
+    "numberRegion": 1869,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "LC": {
+    "countryCode": "圣卢西亚",
+    "numberRegion": 1758,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "SM": {
+    "countryCode": "圣马力诺",
+    "numberRegion": 378,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "PM": {
+    "countryCode": "圣皮埃尔和密克隆群岛",
+    "numberRegion": 508,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "VC": {
+    "countryCode": "圣文森特和格林纳丁斯",
+    "numberRegion": 1784,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "LK": {
+    "countryCode": "斯里兰卡",
+    "numberRegion": 94,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "SK": {
+    "countryCode": "斯洛伐克",
+    "numberRegion": 421,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "SI": {
+    "countryCode": "斯洛文尼亚",
+    "numberRegion": 386,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "SJ": {
+    "countryCode": "斯瓦尔巴和扬马延",
+    "numberRegion": 47,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "SZ": {
+    "countryCode": "斯威士兰",
+    "numberRegion": 268,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "SD": {
+    "countryCode": "苏丹",
+    "numberRegion": 249,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "SR": {
+    "countryCode": "苏里南",
+    "numberRegion": 597,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "SB": {
+    "countryCode": "所罗门群岛",
+    "numberRegion": 677,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "SO": {
+    "countryCode": "索马里",
+    "numberRegion": 252,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "TJ": {
+    "countryCode": "塔吉克斯坦",
+    "numberRegion": 992,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "TW": {
+    "countryCode": "台湾（中国）",
+    "numberRegion": 886,
+    "CNDefaultLanguage": "zh-TW",
+    "EXPDefaultLanguage": "zh-TW"
+  },
+  "TH": {
+    "countryCode": "泰国",
+    "numberRegion": 66,
+    "CNDefaultLanguage": "th",
+    "EXPDefaultLanguage": "th"
+  },
+  "TZ": {
+    "countryCode": "坦桑尼亚",
+    "numberRegion": 255,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "TO": {
+    "countryCode": "汤加",
+    "numberRegion": 676,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "TC": {
+    "countryCode": "特克斯与凯科斯群岛",
+    "numberRegion": 1649,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "TT": {
+    "countryCode": "特立尼达和多巴哥",
+    "numberRegion": 1868,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "TN": {
+    "countryCode": "突尼斯",
+    "numberRegion": 216,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "TV": {
+    "countryCode": "图瓦卢",
+    "numberRegion": 688,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "TR": {
+    "countryCode": "土耳其",
+    "numberRegion": 90,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "TM": {
+    "countryCode": "土库曼斯坦",
+    "numberRegion": 993,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "TK": {
+    "countryCode": "托克劳",
+    "numberRegion": 690,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "WF": {
+    "countryCode": "瓦利斯和富图纳",
+    "numberRegion": 681,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "VU": {
+    "countryCode": "瓦努阿图",
+    "numberRegion": 678,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "GT": {
+    "countryCode": "危地马拉",
+    "numberRegion": 502,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "es"
+  },
+  "VE": {
+    "countryCode": "委内瑞拉",
+    "numberRegion": 58,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "es"
+  },
+  "BN": {
+    "countryCode": "文莱",
+    "numberRegion": 673,
+    "CNDefaultLanguage": "ms",
+    "EXPDefaultLanguage": "ms"
+  },
+  "UG": {
+    "countryCode": "乌干达",
+    "numberRegion": 256,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "UA": {
+    "countryCode": "乌克兰",
+    "numberRegion": 380,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "UY": {
+    "countryCode": "乌拉圭",
+    "numberRegion": 598,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "es"
+  },
+  "UZ": {
+    "countryCode": "乌兹别克斯坦",
+    "numberRegion": 998,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "ES": {
+    "countryCode": "西班牙",
+    "numberRegion": 34,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "es"
+  },
+  "GR": {
+    "countryCode": "希腊",
+    "numberRegion": 30,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "HK": {
+    "countryCode": "香港（中国）",
+    "numberRegion": 852,
+    "CNDefaultLanguage": "zh",
+    "EXPDefaultLanguage": "zh"
+  },
+  "SG": {
+    "countryCode": "新加坡",
+    "numberRegion": 65,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "NC": {
+    "countryCode": "新喀里多尼亚",
+    "numberRegion": 687,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "NZ": {
+    "countryCode": "新西兰",
+    "numberRegion": 64,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "HU": {
+    "countryCode": "匈牙利",
+    "numberRegion": 36,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "hu"
+  },
+  "SY": {
+    "countryCode": "叙利亚",
+    "numberRegion": 963,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "JM": {
+    "countryCode": "牙买加",
+    "numberRegion": 1876,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "AM": {
+    "countryCode": "亚美尼亚",
+    "numberRegion": 374,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "YE": {
+    "countryCode": "也门",
+    "numberRegion": 967,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "IQ": {
+    "countryCode": "伊拉克",
+    "numberRegion": 964,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "IR": {
+    "countryCode": "伊朗",
+    "numberRegion": 98,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "IL": {
+    "countryCode": "以色列",
+    "numberRegion": 972,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "IT": {
+    "countryCode": "意大利",
+    "numberRegion": 39,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "IN": {
+    "countryCode": "印度",
+    "numberRegion": 91,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "hi"
+  },
+  "ID": {
+    "countryCode": "印度尼西亚",
+    "numberRegion": 62,
+    "CNDefaultLanguage": "id",
+    "EXPDefaultLanguage": "id"
+  },
+  "UK": {
+    "countryCode": "英国",
+    "numberRegion": 44,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "VG": {
+    "countryCode": "英属维尔京群岛",
+    "numberRegion": 1284,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "JO": {
+    "countryCode": "约旦",
+    "numberRegion": 962,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "VN": {
+    "countryCode": "越南",
+    "numberRegion": 84,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "ZM": {
+    "countryCode": "赞比亚",
+    "numberRegion": 260,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "JE": {
+    "countryCode": "泽西岛",
+    "numberRegion": 441534,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "TD": {
+    "countryCode": "乍得",
+    "numberRegion": 235,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "CL": {
+    "countryCode": "智利",
+    "numberRegion": 56,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "es"
+  },
+  "CF": {
+    "countryCode": "中非共和国",
+    "numberRegion": 236,
+    "CNDefaultLanguage": "en",
+    "EXPDefaultLanguage": "en"
+  },
+  "CN": {
+    "countryCode": "中国",
+    "numberRegion": 86,
+    "CNDefaultLanguage": "zh",
+    "EXPDefaultLanguage": "zh"
+  }
+}

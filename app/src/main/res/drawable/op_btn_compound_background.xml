@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple android:color="@color/op_incall_accent_color"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <selector>
+            <item android:state_enabled="false" android:drawable="@android:color/transparent" />
+            <item android:state_selected="true" android:drawable="@drawable/op_fab_white" />
+            <item android:drawable="@android:color/transparent" />
+        </selector>
+    </item>
+</ripple>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="@dimen/op_in_call_button_size" android:width="@dimen/op_in_call_button_size" android:viewportWidth="24.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:name="Mask" android:fillColor="@color/op_ic_toolbar_color" android:pathData="M12.6364,1.36361C12.379,1.10621 11.9919,1.02921 11.6556,1.16851C11.3193,1.30781 11.1,1.63599 11.1,2V9.8272L7.6364,6.36361L6.36361,7.6364L10.7272,12L6.36361,16.3636L7.6364,17.6364L11.1,14.1728V22C11.1,22.364 11.3193,22.6922 11.6556,22.8315C11.9919,22.9708 12.379,22.8938 12.6364,22.6364L17.6364,17.6364C17.9879,17.2849 17.9879,16.7151 17.6364,16.3636L13.2728,12L17.6364,7.6364C17.9879,7.28493 17.9879,6.71508 17.6364,6.36361L12.6364,1.36361ZM15.7272,17L12.9,19.8272V14.1728L15.7272,17ZM15.7272,7L12.9,4.17279V9.82721L15.7272,7Z" android:fillType="evenOdd" />
+</vector>

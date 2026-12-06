@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="center" android:height="60.5dip" android:width="144.0dip" android:drawable="@drawable/call_btn_end_bg_light_blur" android:top="16.0dip" />
+    <item android:gravity="center" android:height="58.0dip" android:width="144.0dip" android:drawable="@drawable/call_btn_end_bg_light" />
+</layer-list>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layoutDirection="ltr"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/dialog_arrow" android:layout_width="16.0dip" android:layout_height="214.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/ic_satellite_pop_arrow" android:forceDarkAllowed="false" />
+    <LinearLayout android:orientation="vertical" android:background="@drawable/satellite_pop_corners" android:layout_width="309.0dip" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:layout_marginBottom="5.0dip" android:layout_marginEnd="5.0dip">
+        <TextView android:textSize="18.0dip" android:textColor="@color/coui_color_primary_neutral" android:gravity="center" android:id="@id/dialog_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:text="@string/satellite_switch_earpiece_title" android:fontFamily="sans-serif-medium" android:layout_marginStart="@dimen/coui_alert_dialog_message_padding_left" android:layout_marginEnd="@dimen/coui_alert_dialog_message_padding_left" style="@style/COUIAlertDialogTitleStyle" />
+        <com.coui.appcompat.scrollview.COUIScrollView android:id="@id/dialog_scroll_view" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0dip" android:gravity="start|center" android:id="@id/dialog_content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/satellite_switch_earpiece_warning" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/COUIAlertDialogMessageStyle" />
+                <com.oplus.anim.EffectiveAnimationView android:id="@id/floating_view_guide_anim" android:layout_width="fill_parent" android:layout_height="212.0dip" android:forceDarkAllowed="false" app:anim_autoPlay="true" app:anim_loop="true" app:anim_rawRes="@raw/satellite_guide" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/dialog_content" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.coui.appcompat.scrollview.COUIScrollView>
+        <RelativeLayout android:id="@id/satellite_check_box" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layoutDirection="locale" android:layout_marginStart="24.0dip">
+            <CheckBox android:theme="@style/COUIColorTheme" android:id="@id/not_show_check" android:layout_width="22.0dip" android:layout_height="22.0dip" android:layout_centerInParent="true" android:layout_alignParentStart="true" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/coui_color_secondary_neutral" android:ellipsize="end" android:id="@id/not_show_again" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/never_remind" android:maxLines="1" android:layout_centerInParent="true" android:fontFamily="sans-serif-medium" android:layout_marginStart="8.0dip" android:layout_toEndOf="@id/not_show_check" />
+        </RelativeLayout>
+        <com.coui.appcompat.buttonBar.COUIButtonBarLayout android:orientation="horizontal" android:id="@id/buttonPanel" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:minHeight="@dimen/coui_alert_dialog_button_height" android:layoutDirection="locale">
+            <LinearLayout android:visibility="gone" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <com.coui.appcompat.button.COUIButton android:textColor="?couiColorContainerTheme" android:id="@android:id/button3" android:visibility="gone" android:singleLine="false" style="@style/COUIAlertDialogBottomButtonSecondary" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <com.coui.appcompat.button.COUIButton android:textSize="16.0dip" android:textColor="?couiColorContainerTheme" android:id="@android:id/button2" android:text="@string/oplus_cancel" android:singleLine="true" style="@style/COUIAlertDialogBottomButtonSecondary" />
+            </LinearLayout>
+            <ImageView android:id="@id/coui_dialog_button_divider_1" android:visibility="gone" style="@style/COUIAlertDialogBottomButtonDivider" />
+            <LinearLayout android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <com.coui.appcompat.button.COUIButton android:textSize="16.0dip" android:textColor="?couiColorContainerTheme" android:id="@android:id/button1" android:text="@string/satellite_switch" android:singleLine="true" style="@style/COUIAlertDialogBottomButtonSecondary" />
+            </LinearLayout>
+            <ImageView android:id="@id/coui_dialog_button_divider_2" android:visibility="visible" style="@style/COUIAlertDialogBottomButtonDivider" />
+        </com.coui.appcompat.buttonBar.COUIButtonBarLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.anim.EffectiveAnimationView android:id="@id/floating_view_left_json" android:layout_width="18.599976dip" android:layout_height="214.0dip" app:anim_autoPlay="true" app:anim_loop="false" app:anim_rawRes="@raw/red_side" />
+</LinearLayout>

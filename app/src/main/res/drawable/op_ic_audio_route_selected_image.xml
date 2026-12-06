@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="@dimen/op_in_call_button_size" android:width="@dimen/op_in_call_button_size" android:viewportWidth="24.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/op_ic_toolbar_color" android:pathData="M21.6364,6.5364L9.63641,18.5364C9.46763,18.7052 9.23871,18.8 9.00001,18.8C8.76132,18.8 8.5324,18.7052 8.36362,18.5364L2.36362,12.5364L3.63641,11.2636L9.00001,16.6272L20.3636,5.26361L21.6364,6.5364Z" android:fillType="evenOdd" />
+</vector>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/op_rtt_chat_list_item_margin_top" android:layout_marginStart="@dimen/op_rtt_chat_list_item_margin_left" android:layout_marginEnd="@dimen/op_rtt_chat_list_item_margin_right"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/rtt_chat_message_container" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/rtt_chat_avatar" android:visibility="gone" android:layout_width="40.0dip" android:layout_height="40.0dip" android:contentDescription="@string/content_description_rtt_chat_avatar" android:layout_marginStart="8.0dip" android:layout_marginEnd="8.0dip" />
+        <TextView android:textSize="16.0sp" android:id="@id/rtt_chat_message" android:paddingTop="@dimen/op_chat_message_padding_top_bottom" android:paddingBottom="@dimen/op_chat_message_padding_top_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/op_chat_message_max_width" android:lineSpacingExtra="0.0sp" android:fontFamily="sans-serif-light" android:paddingStart="@dimen/op_rtt_margin_right2" android:paddingEnd="@dimen/op_rtt_margin_right2" />
+    </LinearLayout>
+</LinearLayout>

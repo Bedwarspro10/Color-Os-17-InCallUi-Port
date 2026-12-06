@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<profiles>
+    <consumer connectionType="BT|BLE|WIFI" impl="com.android.incallui.number_recognition.icdf.consumer.NumberRecognitionConsumer" limit="ANY" name="NumberRecognitionConsumer" timeout="10" urn="icdf.number.recognition:1.0">
+        <channel id="104" priority="low" reliability="disable" />
+        <channel id="110" priority="low" reliability="disable" />
+    </consumer>
+    <consumer connectionType="BT|BLE|WIFI" impl="com.android.incallui.virtualmodem.contact.consumer.ContactQueryConsumer" limit="ANY" name="ContactQueryConsumer" timeout="10" urn="icdf.contacts.provider:1.0">
+        <channel id="104" priority="low" reliability="disable" />
+        <channel id="110" priority="low" reliability="disable" />
+    </consumer>
+    <consumer connectionType="BT|BLE|WIFI" impl="com.android.incallui.virtualmodem.whitelist.consumer.WhitelistQueryConsumer" limit="ANY" name="WhitelistQueryConsumer" timeout="10" urn="blacklistapp.icdf.service:1.0">
+        <channel id="104" priority="low" reliability="disable" />
+        <channel id="110" priority="low" reliability="disable" />
+    </consumer>
+    <consumer connectionType="BT|BLE|WIFI" impl="com.android.incallui.virtualmodem.videocall.consumer.VideoCallConsumer" limit="ANY" name="VideoCallConsumer" timeout="10" urn="icdf.videocall.service:1.0">
+        <channel id="104" priority="low" reliability="disable" />
+        <channel id="110" priority="low" reliability="disable" />
+    </consumer>
+    <provider connectionType="BT|BLE|WIFI" impl="com.android.incallui.virtualmodem.videocall.provider.VideoCallProvider" limit="ANY" name="VideoCallProvider" timeout="10" urn="icdf.videocall.service:1.0">
+        <channel id="104" priority="low" reliability="disable" />
+        <channel id="110" priority="low" reliability="disable" />
+    </provider>
+</profiles>

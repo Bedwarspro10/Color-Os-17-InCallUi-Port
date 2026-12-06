@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/incall_call_card_cert_card_corner" />
+            <solid android:color="@color/incall_call_card_cert_card_btn_color" />
+        </shape>
+    </item>
+</layer-list>

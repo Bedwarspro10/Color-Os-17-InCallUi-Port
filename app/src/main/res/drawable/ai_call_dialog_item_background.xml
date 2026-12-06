@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector android:enterFadeDuration="100" android:exitFadeDuration="360"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false">
+        <shape>
+            <solid android:color="@color/coui_list_selector_color_disabled" />
+            <corners android:radius="24.0dip" />
+        </shape>
+    </item>
+    <item android:state_pressed="true">
+        <shape>
+            <solid android:color="?couiColorPressBackground" />
+            <corners android:radius="24.0dip" />
+        </shape>
+    </item>
+    <item>
+        <color android:color="@null" />
+    </item>
+</selector>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<drawable app:answerDrawSolidCircle="false" app:answerFallbackCircleColor="@color/incall_answer_slide_idle_material_blend_base" app:answerIcon="@drawable/incall_ic_video_answer" class="com.android.incallui.oplus.answerview.drawable.AnswerCircleIconDrawable"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

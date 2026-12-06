@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<filter-conf>
+    <match>毛里求斯|查戈斯群岛</match>
+    <match>费迪南德岛</match>
+    <match>费迪南德岛</match>
+    <match>福克兰群岛|福克蘭群島|Falkland Islands</match>
+    <match>马尔维纳斯群岛|馬爾維納斯群島|Islas Malvinas</match>
+    <match>南乔治亚岛|南桑威奇群岛|马尔维纳斯群岛|South Georgia|South Sandwich</match>
+    <match>卡拉帕尼|Kalapani|Uttaranchal|Kailash Mansarovar Track</match>
+    <match>利皮亚杜拉|利皮亞杜拉|Lipiadura|DHARCHULA|北阿坎德邦</match>
+    <match>比托拉格尔县|比托拉格爾縣|Pithoragarh</match>
+    <match>利普勒赫|Liplach</match>
+    <match>利扬库尔岩|Gyeongsangbugdo</match>
+    <match>苏斯塔|蘇斯塔|Susta|Pashchimanchal|Laxmipur Rampurwa</match>
+    <match>先生湾|Sir Creek|Gujarat|信德省|古吉拉特邦卡奇|古吉拉特邦</match>
+    <match>阿拉伯河|شط العرب|روندرود|Shatt al-Arab|Al Faw|Grand Faw Port|胡齐斯坦省|Al-Faw|Basra Governorate</match>
+    <match>阿巴丹|Abadan</match>
+    <match>Aksai Chin|阿克赛钦|阿克賽欽</match>
+    <match>舍巴农场|库奈特拉|北部区戈兰高地|Shebaa farms|مزارع شبعا‎|הר דוב，Har Do|Havot Sheba'a|חוות שבעא</match>
+    <match>伊米亚|伊米亞|Imia|Kardak|卡达克岛|卡達克島|Καρντάκ|Kalymnos</match>
+    <match>西撒哈拉|姆尔祖格|Western Sahara|Sahara Occidental|Taneẓroft Tutrimt|لصحراء الغربية</match>
+    <match>直布罗陀|Gibraltar</match>
+    <match>梅利利亚|梅利利亞|Melilla</match>
+    <match>休达|休達|Ceuta|Sebta|سبتة|Sabtah</match>
+    <match>独岛|獨島|竹岛|竹島|里昂科礁|たけしま|독도|Rochers de Liancourt|Liancourt Rocks|リアンクール岩礁|리앙쿠르 암초</match>
+    <match>奥利文萨|奧利文薩|Olivenza|Olivença|Extremadura</match>
+    <match>尼加拉瓜|圣胡安河省|聖胡安河省|Río San Juan|里奥圣胡安|rio san juan|Rio San Juan|রিও সান হুয়ান বিভাগ|रिओ सैन जुआन विभाग|San Carlos, Nicaragua</match>
+    <match>南达尔帕蒂岛|South Talpatti Island|দক্ষিণ তালপট্টি দ্বীপ|दक्षिण तालपटि द्वीप|沙姆纳格尔|New mor|萨德基拉夏穆纳戈</match>
+    <match>米金戈岛|米金戈島|Migingo Island|尼安扎|米戈里|米戈利</match>
+    <match>Remba岛|Remba島|Ilemba Island|霍马湾|CWQH+H5F, Kenya</match>
+    <match>Sigulu岛|Sigulu島|Kisiwa cha Sigulu|Bukooli|El Biod, Algeria|Sigulu Island|东方省|纳马因戈|锡古卢岛|东部区布吉里</match>
+    <match>埃莱米三角|埃萊米三角|Ilemi Triangle|Rift Valley|Natapal|东赤道, 南苏丹</match>
+    <match>埃姆斯|Eemsdelta</match>
+    <match>多拉德湾西部|Dollard Bay West|下萨克森州埃姆登|Emden, Germany</match>
+    <match>特罗姆兰岛|Île Tromelin|Tromelin Island</match>
+    <match>格洛里厄斯群岛|Îles Glorieuses|Glorioso Islands</match>
+    <match>印度礁|Bassas da India|Basse de Judie</match>
+    <match>欧罗巴岛|Europa Island|Île Europa</match>
+    <match>新胡安岛|Île Juan-de-Nova</match>
+    <match>盖瑟礁|Banc du Geyser</match>
+    <match>马约特|Mayotte|Maore|Mahori</match>
+    <match>南千岛群岛/北方四岛|South Kuril Islands|国後島|択捉島|歯舞群島|色丹島</match>
+    <match>Южный Курильские острова|Кунашир|Итуруп|Хабомай|Шикотан</match>
+    <match>くなしりとう|えとろふとう|はぼまいぐんとう|しこたんとう|ほっぽうよんとう/ほっぽうりょうど/ほっぽうよんとう</match>
+    <match>图兹拉岛|Tuzla Spit Island|Krymsʹkyy Mist|Кримський</match>
+    <match>克里米亚|Crimean Peninsula|克裡米亞|克里米亞|Кры́мский полуо́стров|Кримський півострів|Къырым ярымадасы|Qırım yarımadası|Crimea Republic|Respublika Krym</match>
+    <match>伊万哥罗德|伊万哥羅德|Ivangorod|Jaanilinn|Ивангород|Leningradskaya oblast</match>
+    <match>Hard Pora|克什米尔|克什米爾|Kashmir Valley|कश्मीर|کشمیر|Jammu and Kashmir|192211</match>
+    <match>红海 1900001埃及|Red Sea Governorate|哈拉伊卜三角区|哈拉伊卜三角區|Hala'ib Triangle|Al Bahr al Ahmar|红海省, 埃及|红海州</match>
+    <match>耶路撒冷|الشريف|القدس|ירושלים|Yerushalayim|Yerushalaim|Jerusalem</match>
+</filter-conf>

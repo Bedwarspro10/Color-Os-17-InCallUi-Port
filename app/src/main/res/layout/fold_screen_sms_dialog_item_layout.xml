@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:paddingTop="12.0dip" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content" android:forceDarkAllowed="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/couiTextAppearanceBody" android:textColor="@color/incall_fold_sms_dialog_text_color" android:gravity="start|center" android:id="@id/sms_item" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <View android:layout_gravity="center_horizontal" android:id="@id/divider_line" android:background="#40ffffff" android:layout_width="fill_parent" android:layout_height="@dimen/floating_window_divider_height" android:forceDarkAllowed="false" />
+</LinearLayout>

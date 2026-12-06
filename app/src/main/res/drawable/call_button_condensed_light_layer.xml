@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="oval"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <size android:height="@dimen/call_button_condensed_light_height" android:width="@dimen/call_button_condensed_light_width" />
+    <gradient android:startColor="#ccffffff" android:endColor="#00ffffff" android:type="radial" android:centerX="0.5" android:centerY="0.5" android:gradientRadius="40.0dip" android:centerColor="#40ffffff" />
+</shape>

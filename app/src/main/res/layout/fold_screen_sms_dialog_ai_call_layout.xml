@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ai_call_layout" android:background="@drawable/fold_screen_sms_dialog_item_bg_selector" android:visibility="gone" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/fold_screen_sms_dialog_margin" android:minHeight="@dimen/coui_delete_alert_dialog_button_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/ai_call_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fold_screen_ic_ai_call" android:layout_marginStart="12.0dip" android:layout_marginEnd="@dimen/fold_screen_sms_dialog_ai_call_item_img_text_margin" />
+    <TextView android:textSize="@dimen/TD07" android:textColor="@color/incall_white_color" android:gravity="start|center" android:id="@id/ai_call_msg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/xiaobu_answer" android:fontFamily="sans-serif-medium" android:textAlignment="viewStart" android:layout_marginEnd="12.0dip" android:layout_marginVertical="@dimen/M7" />
+</LinearLayout>

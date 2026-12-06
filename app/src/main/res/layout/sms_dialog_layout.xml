@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.dialog.widget.COUIAlertDialogMaxLinearLayout android:id="@id/parentPanel" style="@style/COUIAlertDialogLayoutStyle.Bottom"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:coui="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.dialog.widget.COUIAlertDialogClipCornerLinearLayout android:id="@id/rootView" style="@style/COUIAlertDialogClipCornerLayoutStyle">
+        <LinearLayout android:id="@id/topPanel" style="@style/COUIAlertDialogTopPanelStyle">
+            <LinearLayout android:id="@id/title_template" style="@style/COUIAlertDialogTitleTemplateStyle">
+                <ImageView android:id="@android:id/icon" style="@style/COUIAlertDialogIconStyle" />
+                <com.coui.appcompat.dialog.widget.COUIDialogTitle android:ellipsize="end" android:id="@id/alertTitle" android:maxLines="5" style="@style/COUIAlertDialogTitleStyle" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:id="@id/contentPanel" android:layout_weight="1.0" style="@style/COUIAlertDialogContentPanelStyle">
+            <com.coui.appcompat.dialog.widget.COUIMaxHeightNestedScrollView android:scrollbarStyle="insideOverlay" android:id="@id/scrollView" android:paddingTop="@dimen/bottom_dialog_scroll_padding_top" android:paddingBottom="@dimen/bottom_dialog_scroll_padding_bottom" coui:scrollViewMaxHeight="@dimen/coui_alert_dialog_builder_content_max_height" coui:scrollViewMinHeight="@dimen/coui_alert_dialog_builder_content_min_height" style="@style/COUIAlertDialogMessageScrollViewStyle">
+                <TextView android:textSize="@dimen/coui_button_alert_dialog_builder_message_text_size" android:textColor="?couiColorLabelSecondary" android:id="@android:id/message" style="@style/COUIAlertDialogMessageStyle" />
+            </com.coui.appcompat.dialog.widget.COUIMaxHeightNestedScrollView>
+            <LinearLayout android:id="@id/listPanel" style="@style/COUIAlertDialogListPanelStyle" />
+        </LinearLayout>
+        <FrameLayout android:id="@id/customPanel" android:layout_weight="1.0" style="@style/COUIAlertDialogCustomPanelStyle">
+            <FrameLayout android:id="@id/custom" style="@style/COUIAlertDialogCustomStyle" />
+        </FrameLayout>
+    </com.coui.appcompat.dialog.widget.COUIAlertDialogClipCornerLinearLayout>
+</com.coui.appcompat.dialog.widget.COUIAlertDialogMaxLinearLayout>

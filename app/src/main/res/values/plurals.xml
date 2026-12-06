@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="call_time_duration_day">
+        <item quantity="other">%d days</item>
+        <item quantity="one">%d day</item>
+    </plurals>
+    <plurals name="call_time_duration_hour">
+        <item quantity="other">%d h</item>
+        <item quantity="one">%d h</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="other">Page %1$d of %2$d</item>
+        <item quantity="one">Page %1$d of %2$d</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d h</item>
+        <item quantity="one">1 h</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d min</item>
+        <item quantity="one">1 min</item>
+    </plurals>
+    <plurals name="duration_seconds">
+        <item quantity="other">%d s</item>
+        <item quantity="one">1 s</item>
+    </plurals>
+    <plurals name="incall_conference_participant">
+        <item quantity="other">%d participants</item>
+        <item quantity="one">%d participant</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="other">%d new notifications</item>
+        <item quantity="one">%d new notification</item>
+    </plurals>
+    <plurals name="satellite_active_last_time">
+        <item quantity="other">"There's a time limit for satellite calls. %s seconds left."</item>
+        <item quantity="one">"There's a time limit for satellite calls. %s second left."</item>
+    </plurals>
+    <plurals name="satellite_call_remain_time">
+        <item quantity="other">Remaining time: %s seconds</item>
+        <item quantity="one">Remaining time: %s second</item>
+    </plurals>
+</resources>
