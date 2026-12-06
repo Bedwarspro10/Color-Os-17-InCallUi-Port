@@ -7,12 +7,17 @@
         android:text="INCOMING CALL" android:textColor="#B9C1CC" android:textSize="12sp" android:letterSpacing="0.18"
         app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
         android:layout_marginTop="54dp" />
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/incomingAnimation" android:layout_width="72dp" android:layout_height="72dp"
+        app:lottie_rawRes="@raw/card_incoming" app:lottie_autoPlay="true" app:lottie_loop="true"
+        app:layout_constraintTop_toBottomOf="@id/callStatus" app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" android:layout_marginTop="18dp" />
     <ImageView android:id="@+id/avatar" android:layout_width="70dp" android:layout_height="70dp"
         android:src="@drawable/incall_avatar_placeholder" android:contentDescription="Caller avatar"
-        app:layout_constraintTop_toBottomOf="@id/callStatus" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginTop="26dp" />
+        app:layout_constraintTop_toBottomOf="@id/incomingAnimation" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp" />
     <TextView android:id="@+id/callerName" android:layout_width="0dp" android:layout_height="wrap_content"
-        android:text="Unknown caller" android:textColor="@color/incall_text" android:textSize="32dp" android:gravity="center"
+        android:text="Unknown caller" android:textColor="@color/incall_text" android:textSize="32sp" android:gravity="center"
         android:maxLines="2" android:ellipsize="end"
         app:layout_constraintTop_toBottomOf="@id/avatar" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
         android:layout_marginTop="18dp" />
@@ -34,12 +39,18 @@
         android:columnCount="3" android:rowCount="2" android:alignmentMode="alignMargins"
         app:layout_constraintBottom_toTopOf="@id/hangup" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
         android:layout_marginBottom="20dp">
-        <Button android:id="@+id/mute" style="@style/InCallAction" android:text="Mute" />
-        <Button android:id="@+id/keypad" style="@style/InCallAction" android:text="Keypad" />
-        <Button android:id="@+id/speaker" style="@style/InCallAction" android:text="Speaker" />
-        <Button android:id="@+id/hold" style="@style/InCallAction" android:text="Hold" />
-        <Button android:id="@+id/addCall" style="@style/InCallAction" android:text="Add call" />
-        <Button android:id="@+id/more" style="@style/InCallAction" android:text="More" />
+        <Button android:id="@+id/mute" style="@style/InCallAction" android:text="Mute"
+            android:drawableTop="@drawable/incall_btn_mute_call_normal" android:drawablePadding="5dp" />
+        <Button android:id="@+id/keypad" style="@style/InCallAction" android:text="Keypad"
+            android:drawableTop="@drawable/incall_btn_dialpad_normal" android:drawablePadding="5dp" />
+        <Button android:id="@+id/speaker" style="@style/InCallAction" android:text="Speaker"
+            android:drawableTop="@drawable/incall_btn_audiomode_speaker_normal" android:drawablePadding="5dp" />
+        <Button android:id="@+id/hold" style="@style/InCallAction" android:text="Hold"
+            android:drawableTop="@drawable/incall_btn_hold_call_normal" android:drawablePadding="5dp" />
+        <Button android:id="@+id/addCall" style="@style/InCallAction" android:text="Add call"
+            android:drawableTop="@drawable/op_ic_rtt_audio_speaker_normal" android:drawablePadding="5dp" />
+        <Button android:id="@+id/more" style="@style/InCallAction" android:text="More"
+            android:drawableTop="@drawable/icon_incall_up_flag" android:drawablePadding="5dp" />
     </GridLayout>
 
     <Button android:id="@+id/hangup" android:layout_width="70dp" android:layout_height="70dp"
